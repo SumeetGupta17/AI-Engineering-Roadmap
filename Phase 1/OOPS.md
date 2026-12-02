@@ -5,9 +5,9 @@
 2. Why use OOP?
 3. Classes and Objects
 4. Attributes and Methods
-5. self keyword
-6. __init__() constructor
-7. Instance Attributes vs Class Attributes
+5. self keyword: (its not a keyword)
+6. __init__() constructor and __new__()
+7. Instance Attributes vs Class Attributes (do they have static method)
 8. Instance Methods vs Class Methods vs Static Methods
 
 ### 2. Four Pillars of OOP
